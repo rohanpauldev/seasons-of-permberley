@@ -1,0 +1,14 @@
+pyeodh==0.1.13
+xarray==2025.12.0
+dask==2026.8.0
+kerchunk==0.2.10
+fsspec
+rasterio==1.5.2
+shapely==2.2.0
+pyproj==3.8.0
+pandas==2.2.3
+numpy==2.4.6
+scipy==1.16.3
+holoviews==1.23.2
+hvplot==0.13.0
+folium==0.20.0
